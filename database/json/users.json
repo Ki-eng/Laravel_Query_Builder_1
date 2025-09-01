@@ -1,0 +1,51 @@
+[
+    {
+        "name" : "kiran saleem",
+        "email": "km@gmail.com",
+        "age" : "25",
+        "city" : "karachi"
+    },
+    {
+        "name" : "sumbal zaheer",
+        "email": "sz@gmail.com",
+        "age" : "26",
+        "city" : "lahore"
+    },
+    {
+        "name" : "aimun anees",
+        "email": "aa@gmail.com",
+        "age" : "22",
+        "city" : "islamabad"
+    },
+    {
+        "name" : "faheem saleem",
+        "email": "fs@gmail.com",
+        "age" : "23",
+        "city" : "multan"
+    },
+    {
+        "name" : "waseem saleem",
+        "email": "ws@gmail.com",
+        "age" : "30",
+        "city" : "karachi"
+    },
+    {
+        "name" : "mehreen saleem",
+        "email": "ms@gmail.com",
+        "age" : "32",
+        "city" : "lahore"
+    },
+    {
+        "name" : "nimrah irshad",
+        "email": "ni@gmail.com",
+        "age" : "27",
+        "city" : "multan"
+    },
+    {
+        "name" : "Ahad Ali",
+        "email": "ai@gmail.com",
+        "age" : "24",
+        "city" : "islamabad"
+    }
+
+]
